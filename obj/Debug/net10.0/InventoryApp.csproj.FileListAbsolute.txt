@@ -1,0 +1,14 @@
+D:\FresherIP\mini project\InventoryApp\bin\Debug\net10.0\InventoryApp.exe
+D:\FresherIP\mini project\InventoryApp\bin\Debug\net10.0\InventoryApp.deps.json
+D:\FresherIP\mini project\InventoryApp\bin\Debug\net10.0\InventoryApp.runtimeconfig.json
+D:\FresherIP\mini project\InventoryApp\bin\Debug\net10.0\InventoryApp.dll
+D:\FresherIP\mini project\InventoryApp\bin\Debug\net10.0\InventoryApp.pdb
+D:\FresherIP\mini project\InventoryApp\obj\Debug\net10.0\InventoryApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\FresherIP\mini project\InventoryApp\obj\Debug\net10.0\InventoryApp.AssemblyInfoInputs.cache
+D:\FresherIP\mini project\InventoryApp\obj\Debug\net10.0\InventoryApp.AssemblyInfo.cs
+D:\FresherIP\mini project\InventoryApp\obj\Debug\net10.0\InventoryApp.csproj.CoreCompileInputs.cache
+D:\FresherIP\mini project\InventoryApp\obj\Debug\net10.0\InventoryApp.dll
+D:\FresherIP\mini project\InventoryApp\obj\Debug\net10.0\refint\InventoryApp.dll
+D:\FresherIP\mini project\InventoryApp\obj\Debug\net10.0\InventoryApp.pdb
+D:\FresherIP\mini project\InventoryApp\obj\Debug\net10.0\InventoryApp.genruntimeconfig.cache
+D:\FresherIP\mini project\InventoryApp\obj\Debug\net10.0\ref\InventoryApp.dll
